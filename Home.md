@@ -55,5 +55,9 @@ Welcome to the emscripten wiki!
 5. 进行胶水代码加载wasm
     * 需要注意利用流加载的方式，需要设置响应头 Content-Type：application/wasm
     * 关键问题使用Module进行内存读写和借口调用，代码上传中。。。
+# 胶水代码使用
+1. 将项目中编译好的js html 和 wasm文件，放在web项目的静态路劲下
+2. 使用IDEA启动springboot项目，作为服务端
+3. 通过web形式打开该网站
 
    
